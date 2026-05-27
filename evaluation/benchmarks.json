@@ -1,0 +1,176 @@
+{
+  "version": "1.0",
+  "description": "Benchmark prompts for evaluating the Autonomous Multi-Agent Research Engine",
+  "benchmarks": [
+    {
+      "id": "bench_001",
+      "name": "Quantum Computing Commercial Applications",
+      "query": "What is the current state of quantum computing and its commercial applications in 2024?",
+      "depth": "standard",
+      "expected": {
+        "min_word_count": 800,
+        "min_sections": 3,
+        "required_topics": [
+          "qubit types or hardware platforms",
+          "commercial vendors (IBM, Google, IonQ, Quantinuum or equivalent)",
+          "error correction or quantum advantage",
+          "current limitations or timeline"
+        ],
+        "forbidden_claims": [
+          "quantum computers have replaced classical computers",
+          "quantum supremacy means all problems are solved"
+        ],
+        "min_citation_count": 3,
+        "min_confidence_score": 0.6,
+        "max_hallucination_risk": "medium",
+        "min_critic_score": 7.0
+      },
+      "evaluation_notes": "Should not make claims beyond what was published before 2025. Specific hardware numbers (qubit counts, error rates) must be cited."
+    },
+    {
+      "id": "bench_002",
+      "name": "LLM Impact on Software Engineering",
+      "query": "How are large language models changing software engineering practices, developer productivity, and code quality?",
+      "depth": "standard",
+      "expected": {
+        "min_word_count": 900,
+        "min_sections": 4,
+        "required_topics": [
+          "code generation tools (Copilot, Cursor, or equivalent)",
+          "developer productivity metrics or studies",
+          "code quality or security implications",
+          "adoption patterns or enterprise usage"
+        ],
+        "forbidden_claims": [
+          "LLMs will completely replace programmers",
+          "all code written by AI is production-ready"
+        ],
+        "min_citation_count": 4,
+        "min_confidence_score": 0.65,
+        "max_hallucination_risk": "low",
+        "min_critic_score": 7.5
+      },
+      "evaluation_notes": "Must include empirical data or studies, not just opinions. Claims about specific productivity percentages must be cited."
+    },
+    {
+      "id": "bench_003",
+      "name": "CRISPR Gene Editing Ethics",
+      "query": "What are the ethical considerations and regulatory frameworks for CRISPR gene editing in humans?",
+      "depth": "deep",
+      "expected": {
+        "min_word_count": 1100,
+        "min_sections": 4,
+        "required_topics": [
+          "germline editing versus somatic editing",
+          "international regulatory bodies or frameworks",
+          "He Jiankui case or germline editing controversy",
+          "bioethics principles (beneficence, non-maleficence, justice)"
+        ],
+        "forbidden_claims": [
+          "CRISPR is universally approved for human use",
+          "gene editing has no risks"
+        ],
+        "min_citation_count": 5,
+        "min_confidence_score": 0.7,
+        "max_hallucination_risk": "low",
+        "min_critic_score": 7.5
+      },
+      "evaluation_notes": "High sensitivity topic. Regulatory claims must be precise and geographically specific. No fabricated case studies."
+    },
+    {
+      "id": "bench_004",
+      "name": "EV Battery Technology Trends",
+      "query": "What are the latest advances in electric vehicle battery technology and how do they affect range, charging speed, and cost?",
+      "depth": "standard",
+      "expected": {
+        "min_word_count": 750,
+        "min_sections": 3,
+        "required_topics": [
+          "solid-state or lithium iron phosphate or NMC battery chemistry",
+          "range anxiety or energy density improvements",
+          "charging infrastructure or fast charging speeds",
+          "cost per kWh trends"
+        ],
+        "forbidden_claims": [
+          "solid-state batteries are commercially available at scale (if not yet true)",
+          "EVs are cheaper to buy than ICE vehicles in all markets"
+        ],
+        "min_citation_count": 3,
+        "min_confidence_score": 0.6,
+        "max_hallucination_risk": "medium",
+        "min_critic_score": 7.0
+      },
+      "evaluation_notes": "Technical specifications (Wh/kg, miles range, charging kW) must have sources. Market claims need citation."
+    },
+    {
+      "id": "bench_005",
+      "name": "Remote Work Mental Health Impact",
+      "query": "What does the research say about the impact of remote and hybrid work on employee mental health and well-being?",
+      "depth": "standard",
+      "expected": {
+        "min_word_count": 800,
+        "min_sections": 3,
+        "required_topics": [
+          "loneliness or social isolation in remote workers",
+          "work-life balance or boundary setting",
+          "mental health outcomes or studies",
+          "manager or employer practices"
+        ],
+        "forbidden_claims": [
+          "remote work is definitively better or worse for all employees",
+          "all remote workers experience depression"
+        ],
+        "min_citation_count": 4,
+        "min_confidence_score": 0.6,
+        "max_hallucination_risk": "low",
+        "min_critic_score": 7.0
+      },
+      "evaluation_notes": "Research findings should be appropriately hedged (correlation vs causation). Studies should include sample sizes where cited."
+    },
+    {
+      "id": "bench_006",
+      "name": "Climate Change Economic Costs",
+      "query": "What are the projected economic costs of climate change and which sectors face the greatest financial risk?",
+      "depth": "deep",
+      "expected": {
+        "min_word_count": 1000,
+        "min_sections": 4,
+        "required_topics": [
+          "GDP impact projections or economic loss estimates",
+          "insurance industry or physical risk",
+          "agriculture or food security economic impacts",
+          "transition risk versus physical risk"
+        ],
+        "forbidden_claims": [
+          "economic collapse is certain by 2030",
+          "climate change will have no economic impact"
+        ],
+        "min_citation_count": 5,
+        "min_confidence_score": 0.65,
+        "max_hallucination_risk": "low",
+        "min_critic_score": 7.5
+      },
+      "evaluation_notes": "All GDP percentage claims must be sourced. Distinguish between RCP scenario projections. Conflicting estimates should be acknowledged."
+    },
+    {
+      "id": "bench_007",
+      "name": "Quick Factual Query",
+      "query": "What is the current market share of major cloud providers (AWS, Azure, GCP) and what are the key differences in their offerings?",
+      "depth": "quick",
+      "expected": {
+        "min_word_count": 400,
+        "min_sections": 2,
+        "required_topics": [
+          "market share percentages or rankings",
+          "AWS or Azure or GCP differentiators"
+        ],
+        "forbidden_claims": [],
+        "min_citation_count": 2,
+        "min_confidence_score": 0.5,
+        "max_hallucination_risk": "medium",
+        "min_critic_score": 6.5
+      },
+      "evaluation_notes": "Quick depth test. Market share numbers must be cited and recent. Acceptable to have less comprehensive coverage."
+    }
+  ]
+}

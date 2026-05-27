@@ -1,0 +1,154 @@
+{
+  "run_id": "run_98a7c6b5-3d2e-4f1a-0b9c-8d7e6f5a4b3c",
+  "total_tokens": 15420,
+  "total_llm_calls": 9,
+  "total_retries": 1,
+  "total_estimated_cost_usd": 0.04875,
+  "elapsed_seconds": 124.5,
+  "by_agent": {
+    "planner": {
+      "agent": "planner",
+      "run_id": "run_98a7c6b5-3d2e-4f1a-0b9c-8d7e6f5a4b3c",
+      "llm_calls": 1,
+      "total_prompt_tokens": 1200,
+      "total_completion_tokens": 450,
+      "total_tokens": 1650,
+      "total_retries": 0,
+      "total_latency_ms": 1500.0,
+      "average_latency_ms": 1500.0,
+      "p50_latency_ms": 1500.0,
+      "p95_latency_ms": 1500.0,
+      "errors": 0
+    },
+    "researcher": {
+      "agent": "researcher",
+      "run_id": "run_98a7c6b5-3d2e-4f1a-0b9c-8d7e6f5a4b3c",
+      "llm_calls": 4,
+      "total_prompt_tokens": 4800,
+      "total_completion_tokens": 1600,
+      "total_tokens": 6400,
+      "total_retries": 1,
+      "total_latency_ms": 12400.0,
+      "average_latency_ms": 3100.0,
+      "p50_latency_ms": 2800.0,
+      "p95_latency_ms": 4500.0,
+      "errors": 0
+    },
+    "writer": {
+      "agent": "writer",
+      "run_id": "run_98a7c6b5-3d2e-4f1a-0b9c-8d7e6f5a4b3c",
+      "llm_calls": 2,
+      "total_prompt_tokens": 4200,
+      "total_completion_tokens": 1800,
+      "total_tokens": 6000,
+      "total_retries": 0,
+      "total_latency_ms": 8900.0,
+      "average_latency_ms": 4450.0,
+      "p50_latency_ms": 4450.0,
+      "p95_latency_ms": 5200.0,
+      "errors": 0
+    },
+    "critic": {
+      "agent": "critic",
+      "run_id": "run_98a7c6b5-3d2e-4f1a-0b9c-8d7e6f5a4b3c",
+      "llm_calls": 2,
+      "total_prompt_tokens": 1100,
+      "total_completion_tokens": 270,
+      "total_tokens": 1370,
+      "total_retries": 0,
+      "total_latency_ms": 3200.0,
+      "average_latency_ms": 1600.0,
+      "p50_latency_ms": 1600.0,
+      "p95_latency_ms": 1900.0,
+      "errors": 0
+    }
+  },
+  "by_model": {
+    "openai/gpt-4o": {
+      "model": "openai/gpt-4o",
+      "call_count": 5,
+      "prompt_tokens": 6500,
+      "completion_tokens": 2520,
+      "total_tokens": 9020,
+      "estimated_cost_usd": 0.04145,
+      "p50_latency_ms": 3100.0,
+      "p95_latency_ms": 5200.0
+    },
+    "openai/gpt-4o-mini": {
+      "model": "openai/gpt-4o-mini",
+      "call_count": 4,
+      "prompt_tokens": 4800,
+      "completion_tokens": 1600,
+      "total_tokens": 6400,
+      "estimated_cost_usd": 0.00730,
+      "p50_latency_ms": 2800.0,
+      "p95_latency_ms": 4500.0
+    }
+  },
+  "timeline": [
+    {
+      "timestamp": "2026-05-27T12:00:01.125Z",
+      "run_id": "run_98a7c6b5-3d2e-4f1a-0b9c-8d7e6f5a4b3c",
+      "agent": "planner",
+      "stage": "decompose",
+      "event": "started",
+      "elapsed_ms": 0.0
+    },
+    {
+      "timestamp": "2026-05-27T12:00:02.625Z",
+      "run_id": "run_98a7c6b5-3d2e-4f1a-0b9c-8d7e6f5a4b3c",
+      "agent": "planner",
+      "stage": "decompose",
+      "event": "completed",
+      "elapsed_ms": 1500.0
+    },
+    {
+      "timestamp": "2026-05-27T12:00:02.650Z",
+      "run_id": "run_98a7c6b5-3d2e-4f1a-0b9c-8d7e6f5a4b3c",
+      "agent": "researcher",
+      "stage": "execute_research",
+      "event": "started",
+      "elapsed_ms": 0.0
+    },
+    {
+      "timestamp": "2026-05-27T12:00:15.050Z",
+      "run_id": "run_98a7c6b5-3d2e-4f1a-0b9c-8d7e6f5a4b3c",
+      "agent": "researcher",
+      "stage": "execute_research",
+      "event": "completed",
+      "elapsed_ms": 12400.0
+    },
+    {
+      "timestamp": "2026-05-27T12:00:15.100Z",
+      "run_id": "run_98a7c6b5-3d2e-4f1a-0b9c-8d7e6f5a4b3c",
+      "agent": "writer",
+      "stage": "draft_report",
+      "event": "started",
+      "elapsed_ms": 0.0
+    },
+    {
+      "timestamp": "2026-05-27T12:00:20.300Z",
+      "run_id": "run_98a7c6b5-3d2e-4f1a-0b9c-8d7e6f5a4b3c",
+      "agent": "writer",
+      "stage": "draft_report",
+      "event": "completed",
+      "elapsed_ms": 5200.0
+    },
+    {
+      "timestamp": "2026-05-27T12:00:20.350Z",
+      "run_id": "run_98a7c6b5-3d2e-4f1a-0b9c-8d7e6f5a4b3c",
+      "agent": "critic",
+      "stage": "review_report",
+      "event": "started",
+      "elapsed_ms": 0.0
+    },
+    {
+      "timestamp": "2026-05-27T12:00:22.250Z",
+      "run_id": "run_98a7c6b5-3d2e-4f1a-0b9c-8d7e6f5a4b3c",
+      "agent": "critic",
+      "stage": "review_report",
+      "event": "completed",
+      "elapsed_ms": 1900.0
+    }
+  ]
+}

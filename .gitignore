@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# Supabase & Local DB
+.supabase/
+supabase/.temp/
+
+# IDE / Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+.project
+.pydevproject
+
+# Testing & Coverage
+.cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.cov/
+coverage.xml
+*.cover
+nosetests.xml
+pylintrc
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Streamlit Caches
+.streamlit/safe_storage
+.streamlit/config.toml.backup
+
+# Local scratch logs / results
+evaluation/results_latest.json
+evaluation/results_*.json
+*.log
+.gemini/
